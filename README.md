@@ -17,9 +17,8 @@ This IoT project uses NodeMCU, Ultrasonic Sensor, and Relay to monitor and contr
 - Cost-effective & easy installation
 
 ## Files
-- `water_level_code.ino` → Source code
-- `IOT_Report.pdf` → Detailed project report
-- `circuit.png` → Circuit diagram
+- `WaterLevelMonitoring.ino` → Source code
+- `Report.pdf` → Detailed project report
 
 ## How to Run
 1. Upload `water_level_code.ino` to NodeMCU.
